@@ -1,5 +1,5 @@
 <!-- name-start -->
-# LevelTextFix [![CurseForge Project](https://img.shields.io/curseforge/dt/840817?logo=curseforge&label=CurseForge&style=flat-square&labelColor=2D2D2D&color=555555)](https://www.curseforge.com/minecraft/mc-mods/level-text-fix) [![Modrinth Project](https://img.shields.io/modrinth/dt/trJAIZhE?logo=modrinth&label=Modrinth&style=flat-square&labelColor=2D2D2D&color=555555)](https://modrinth.com/mod/level-text-fix) [![Maven Project](https://img.shields.io/maven-metadata/v?style=flat-square&logoColor=D31A38&labelColor=2D2D2D&color=555555&label=Latest&logo=gradle&metadataUrl=https%3A%2F%2Fmaven.blamejared.com%2Fnet%2Fdarkhax%2Fleveltextfix%2Fleveltextfix-common-26.3%2Fmaven-metadata.xml)](https://maven.blamejared.com/net/darkhax/leveltextfix)
+# LevelTextFix [![CurseForge Project](https://img.shields.io/curseforge/dt/840817?logo=curseforge&label=CurseForge&style=flat-square&labelColor=2D2D2D&color=555555)](https://www.curseforge.com/minecraft/mc-mods/level-text-fix) [![Modrinth Project](https://img.shields.io/modrinth/dt/trJAIZhE?logo=modrinth&label=Modrinth&style=flat-square&labelColor=2D2D2D&color=555555)](https://modrinth.com/mod/level-text-fix) [![Maven Project](https://img.shields.io/maven-metadata/v?style=flat-square&logoColor=D31A38&labelColor=2D2D2D&color=555555&label=Latest&logo=gradle&metadataUrl=https%3A%2F%2Fmaven.blamejared.com%2Fnet%2Fdarkhax%2Fleveltextfix%2Fleveltextfix-common-26.4.1%2Fmaven-metadata.xml)](https://maven.blamejared.com/net/darkhax/leveltextfix)
 <!-- name-end -->
 
 <!-- description-start -->
@@ -22,11 +22,11 @@ repositories {
 
 dependencies {
      // NeoForge
-     implementation group: 'net.darkhax.leveltextfix', name: 'leveltextfix-neoforge-26.3', version: '26.3.0.0'
+     implementation group: 'net.darkhax.leveltextfix', name: 'leveltextfix-neoforge-26.4.1', version: '26.4.1.0'
      // Fabric
-     implementation group: 'net.darkhax.leveltextfix', name: 'leveltextfix-fabric-26.3', version: '26.3.0.0'
+     implementation group: 'net.darkhax.leveltextfix', name: 'leveltextfix-fabric-26.4.1', version: '26.4.1.0'
      // Common / MultiLoader / Vanilla / No Loader
-     implementation group: 'net.darkhax.leveltextfix', name: 'leveltextfix-common-26.3', version: '26.3.0.0'
+     implementation group: 'net.darkhax.leveltextfix', name: 'leveltextfix-common-26.4.1', version: '26.4.1.0'
 }
 ```
 

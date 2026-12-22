@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "leveltextfix",
-  "version": "26.3.0.0",
+  "version": "26.4.1.0",
   "name": "LevelTextFix",
   "description": "Fix issues related to level text, and adds acessibility options.",
   "authors": [
@@ -32,9 +32,9 @@
     "leveltextfix.fabric.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.19.5",
+    "fabricloader": ">=0.20.1",
     "fabric-api": "*",
-    "minecraft": ">=26.3",
+    "minecraft": ">=26.4",
     "java": ">=25",
     "prickle": "*"
   },
